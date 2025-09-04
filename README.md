@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi , I'm Ankit kushwaha<br>An enthusiastic student of software engineering who enjoys learning new technologies<br>🌱 I’m currently in my last year <br><br><br><br><br>
+Hi , I'm Ankit kushwaha<br>🎓 Final-year B.Tech CSE student.<br>💻 Interested in coding, web development, and learning new tech. <br>🌱 Currently improving my skills through projects and practice.<br>⚡ Always curious and open to learning.<br><br><br>
 
 
 ## 🌐 Socials:
